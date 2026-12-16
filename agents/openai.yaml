@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wastewater Microbial Data Analysis"
+  short_description: "EMBRACE-compliant analysis of wastewater process and microbial data"
+  default_prompt: "Use $wastewater-microbial-data-analysis to audit, explore, visualize, and model my wastewater microbial and process dataset with EMBRACE-compliant reporting."
+policy:
+  allow_implicit_invocation: true
